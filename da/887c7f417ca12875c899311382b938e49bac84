@@ -1,0 +1,29 @@
+tools/src/test/java/org/apache/kafka/tools/consumer/ConsoleShareConsumerTest.java
+  s_58d00d85c05d46::t_8557e0c779af41 33-34,37,39,41,101,104,106-108,110-117,119-120
+  s_58d00d85c05d46::t_3c1e223069fe52 102-103,105,109,118
+  s_58d00d85c05d46::t_fb3ad19a577a94 121-122
+tools/src/main/java/org/apache/kafka/tools/consumer/ConsoleConsumer.java
+  s_58d00d85c05d46::t_0bd6648fc783e1 121
+tools/src/test/java/org/apache/kafka/tools/consumer/ConsoleConsumerTest.java
+  s_58d00d85c05d46::t_8557e0c779af41 32,34,66-67,72,77,212,215,217-218,220-227,229
+  s_58d00d85c05d46::t_3c1e223069fe52 213-214,216,219,228
+  s_58d00d85c05d46::t_6c4453f047f78c 230-231
+tools/src/main/java/org/apache/kafka/tools/consumer/ConsoleShareConsumer.java
+  s_58d00d85c05d46::t_0bd6648fc783e1 122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "da887c7f417ca12875c899311382b938e49bac84",
+  "prompts": {},
+  "sessions": {
+    "s_58d00d85c05d46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f9e5b-e63e-7fd0-b5ce-72b5e2f30e3a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
