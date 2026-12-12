@@ -1,0 +1,21 @@
+clients/src/main/java/org/apache/kafka/common/Cluster.java
+  s_58d00d85c05d46::t_1be4d211811c7a 232
+clients/src/test/java/org/apache/kafka/common/ClusterTest.java
+  s_58d00d85c05d46::t_8299ea5205f1ce 20-22,27,32,37,100-169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "418ae1616758d7b10ba98b07a0dc92dc039ed1a9",
+  "prompts": {},
+  "sessions": {
+    "s_58d00d85c05d46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f9e5b-e63e-7fd0-b5ce-72b5e2f30e3a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
