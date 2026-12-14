@@ -1,0 +1,22 @@
+connect/api/src/test/java/org/apache/kafka/connect/header/ConnectHeadersTest.java
+  s_58d00d85c05d46::t_430fb925e8e5ef 42,46-47,50,120-187
+  s_58d00d85c05d46::t_19495776c71784 188
+connect/api/src/main/java/org/apache/kafka/connect/header/ConnectHeader.java
+  s_58d00d85c05d46::t_430fb925e8e5ef 76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bca7bca6f8fd83b6f33777623221ae3d6ba36a7a",
+  "prompts": {},
+  "sessions": {
+    "s_58d00d85c05d46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f9e5b-e63e-7fd0-b5ce-72b5e2f30e3a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
