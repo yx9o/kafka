@@ -1,0 +1,22 @@
+clients/src/test/java/org/apache/kafka/common/utils/internals/ImplicitLinkedHashCollectionTest.java
+  s_58d00d85c05d46::t_99227bd6d15289 21-22,138-214
+  s_58d00d85c05d46::t_44e42d1afb3760 215
+clients/src/main/java/org/apache/kafka/common/utils/internals/ImplicitLinkedHashCollection.java
+  s_58d00d85c05d46::t_99227bd6d15289 572
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0ff798bd34d2dcdfa8fe90de61603c222a5eac40",
+  "prompts": {},
+  "sessions": {
+    "s_58d00d85c05d46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f9e5b-e63e-7fd0-b5ce-72b5e2f30e3a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
