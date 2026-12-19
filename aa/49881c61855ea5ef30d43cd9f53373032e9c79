@@ -1,0 +1,22 @@
+tools/src/main/java/org/apache/kafka/tools/EndToEndLatency.java
+  s_58d00d85c05d46::t_d27134e8ce6bf4 310-313
+tools/src/test/java/org/apache/kafka/tools/EndToEndLatencyTest.java
+  s_58d00d85c05d46::t_d27134e8ce6bf4 28-29,202-224
+  s_58d00d85c05d46::t_6b094dddb7c465 225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aa49881c61855ea5ef30d43cd9f53373032e9c79",
+  "prompts": {},
+  "sessions": {
+    "s_58d00d85c05d46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f9e5b-e63e-7fd0-b5ce-72b5e2f30e3a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
