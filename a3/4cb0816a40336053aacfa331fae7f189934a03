@@ -1,0 +1,22 @@
+tools/src/main/java/org/apache/kafka/tools/consumer/DefaultMessageFormatter.java
+  s_58d00d85c05d46::t_fb502ca7b87489 124-127
+tools/src/test/java/org/apache/kafka/tools/consumer/DefaultMessageFormatterTest.java
+  s_58d00d85c05d46::t_fb502ca7b87489 21,25-27,30-33,37,43,46,175-252
+  s_58d00d85c05d46::t_40e0294e4f1625 253
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a34cb0816a40336053aacfa331fae7f189934a03",
+  "prompts": {},
+  "sessions": {
+    "s_58d00d85c05d46": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f9e5b-e63e-7fd0-b5ce-72b5e2f30e3a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yx9o <yangx_soft@163.com>"
+    }
+  }
+}
